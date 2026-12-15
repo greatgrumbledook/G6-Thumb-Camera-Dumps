@@ -29,3 +29,11 @@ f37910b7a6393680be7b0a04de23f1a62edfd1213db9ae9da6c555647f8cd118
 These files contain the complete main flash array of the sampled unit. A matching model name or version string does not establish compatibility. Restoration has not been tested. Neither file is a validated update package.
 
 This independent archive is limited to original G6 dumps and identification data. Firmware rights remain with their respective owners.
+
+## Purchase source and hardware identification
+
+- [AliExpress product listing](https://de.aliexpress.com/item/1005012149047724.html) — product URL supplied by the owner of the sampled camera.
+- [AliExpress seller storefront](https://www.aliexpress.com/store/1103236228) — seller URL supplied by the owner.
+- Exterior variant: yellow camera with rainbow stripes and `1984` marking (seller reference image).
+
+See [hardware identification notes](hardware/E08-5295G/README.md) for the associated sample photographs and their provenance. The purchase source and exterior design are not reliable indicators of firmware compatibility; production batches can differ. The current listing and seller attribution have not been independently verified.
